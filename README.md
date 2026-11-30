@@ -4,7 +4,7 @@
 
 > A curated list of open-source tools for PCB, FPGA, ASIC and chip design.
 
-![Tools](https://img.shields.io/badge/tools-35-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-34-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-8-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-54.9k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Hardware?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Hardware/stargazers)
@@ -102,7 +102,6 @@ pie showData
 - [GHDL](https://github.com/ghdl/ghdl) - A VHDL analyzer, compiler and simulator, with experimental synthesis paths. ![Stars](https://img.shields.io/github/stars/ghdl/ghdl?style=flat-square&label=%E2%AD%90)
 - [GTKWave](https://github.com/gtkwave/gtkwave) - A waveform viewer for VCD, FST and related simulation dumps. ![Stars](https://img.shields.io/github/stars/gtkwave/gtkwave?style=flat-square&label=%E2%AD%90)
 - [Icarus Verilog](https://github.com/steveicarus/iverilog) - A Verilog compiler and simulator. ![Stars](https://img.shields.io/github/stars/steveicarus/iverilog?style=flat-square&label=%E2%AD%90)
-- [Surfer](https://github.com/surfer-project/surfer) - A waveform viewer with a modern interface. ![Stars](https://img.shields.io/github/stars/surfer-project/surfer?style=flat-square&label=%E2%AD%90)
 - [SymbiYosys](https://github.com/YosysHQ/sby) - A front-end for Yosys-based formal verification such as bounded model checking. Solver backends have their own licences. ![Stars](https://img.shields.io/github/stars/YosysHQ/sby?style=flat-square&label=%E2%AD%90)
 - [Verilator](https://github.com/verilator/verilator) - Compiles synthesizable Verilog and SystemVerilog into cycle-accurate C++ or SystemC models. Licence is LGPL-3.0-only or Artistic-2.0. ![Stars](https://img.shields.io/github/stars/verilator/verilator?style=flat-square&label=%E2%AD%90)
 - [Yosys](https://github.com/YosysHQ/yosys) - An RTL synthesis framework with Verilog and synthesizable SystemVerilog support, used in FPGA and ASIC flows. ![Stars](https://img.shields.io/github/stars/YosysHQ/yosys?style=flat-square&label=%E2%AD%90)
@@ -116,7 +115,7 @@ pie showData
 - [Project IceStorm](https://github.com/YosysHQ/icestorm) - Tools and documentation for Lattice iCE40 bitstreams, typically used with Yosys and nextpnr. This is community architecture documentation, not a vendor IDE. ![Stars](https://img.shields.io/github/stars/YosysHQ/icestorm?style=flat-square&label=%E2%AD%90)
 - [Project Oxide](https://github.com/gatecat/prjoxide) - Documentation and tooling for Lattice Nexus devices, intended for use with nextpnr. Coverage and device testing are still incomplete. ![Stars](https://img.shields.io/github/stars/gatecat/prjoxide?style=flat-square&label=%E2%AD%90)
 - [Project Trellis](https://github.com/YosysHQ/prjtrellis) - Documentation and databases for Lattice ECP5 bitstreams, used with nextpnr. ![Stars](https://img.shields.io/github/stars/YosysHQ/prjtrellis?style=flat-square&label=%E2%AD%90)
-- [Project X-Ray](https://github.com/f4pga/prjxray) - Documentation and tooling for the Xilinx 7-series bitstream format. Coverage is incomplete relative to Vivado, and this is not official AMD or Xilinx support. ![Stars](https://img.shields.io/github/stars/f4pga/prjxray?style=flat-square&label=%E2%AD%90)
+- [Project X-Ray](https://github.com/f4pga/prjxray) - Documentation and tooling for the Xilinx 7-series bitstream format. Coverage is incomplete relative to Vivado, and this is not official AMD or Xilinx support. Stale: last push 2025-06-05, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/f4pga/prjxray?style=flat-square&label=%E2%AD%90)
 
 ## ASIC and layout tools
 
@@ -135,7 +134,7 @@ pie showData
 
 ## Open PDKs
 
-- [GlobalFoundries GF180MCU PDK](https://github.com/google/gf180mcu-pdk) - An open PDK for GlobalFoundries 180 nm MCU process. The repository licence is not a substitute for foundry or shuttle-program rules. ![Stars](https://img.shields.io/github/stars/google/gf180mcu-pdk?style=flat-square&label=%E2%AD%90)
+- [GlobalFoundries GF180MCU PDK](https://github.com/google/gf180mcu-pdk) - An open PDK for GlobalFoundries 180 nm MCU process. The repository licence is not a substitute for foundry or shuttle-program rules. Newly flagged: the GitHub repository is archived (checked 2026-11-30). ![Stars](https://img.shields.io/github/stars/google/gf180mcu-pdk?style=flat-square&label=%E2%AD%90)
 - [IHP Open PDK](https://github.com/IHP-GmbH/IHP-Open-PDK) - Open PDK material from IHP, including the SG13G2 process used in several open analog and RF flows. Read IHP documentation and foundry access terms before use. ![Stars](https://img.shields.io/github/stars/IHP-GmbH/IHP-Open-PDK?style=flat-square&label=%E2%AD%90)
 - [SkyWater SKY130 PDK](https://github.com/google/skywater-pdk) - An open PDK for SkyWater 130 nm, widely used with LibreLane and OpenROAD flows. Tape-out still depends on foundry or shuttle-program terms. ![Stars](https://img.shields.io/github/stars/google/skywater-pdk?style=flat-square&label=%E2%AD%90)
 
